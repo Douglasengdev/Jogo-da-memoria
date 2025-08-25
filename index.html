@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Kavoon&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="main.css">
+    <title>Jogo da Memória</title>
+</head>
+<body>
+
+    <div class="login-screen">
+        <div class="logo-container">
+            <img src="./brain 1.svg" alt="Logo do jogo da memória" class="logo-image">
+            <h1 class="game-title">Jogo da Memória</h1>
+            <img src="/goku-nuvem-png-_3631-x-3548_px-137-MB 1.svg" alt="Goku na Nuvem" class="character-image"> 
+        </div>
+
+        <form action="" class="login-form">
+            <label for="username"></label>
+            <input type="text" id="username" name="username" placeholder="Digite seu nome" required>
+            <button type="submit" class="play-button">Play</button>
+        </form>
+    </div>
+
+    <div class="game-screen hidden">
+        <header class="game-info">
+            <h2 class="player-name"></h2>
+            <h2 class="timer">Tempo: <span class="time-value">0</span> </h2>
+        </header>
+
+        <section class="memory-game">
+            <div class="memory-card" data-framework="goku">
+                <img class="front-face" src="./card-Goku1.svg" alt="Goku">
+                <img class="back-face" src="./verso-card.svg" alt="Verso da carta">
+            </div>
+            <div class="memory-card" data-framework="goku">
+                <img class="front-face" src="./Card-Goku2.svg" alt="Goku">
+                <img class="back-face" src="./verso-card.svg" alt="Verso da carta">
+            </div>
+
+            <div class="memory-card" data-framework="boo">
+                <img class="front-face" src="./card-Boo1.svg" alt="Boo">
+                <img class="back-face" src="./verso-card.svg" alt="Verso da carta">
+            </div>
+            <div class="memory-card" data-framework="boo">
+                <img class="front-face" src="./card-Boo2.svg" alt="Boo">
+                <img class="back-face" src="./verso-card.svg" alt="Verso da carta">
+            </div>
+
+            <div class="memory-card" data-framework="cell">
+                <img class="front-face" src="./card-Cell1.svg" alt="Cell">
+                <img class="back-face" src="./verso-card.svg" alt="Verso da carta">
+            </div>
+            <div class="memory-card" data-framework="cell">
+                <img class="front-face" src="./card-Cell1.svg" alt="Cell">
+                <img class="back-face" src="./verso-card.svg" alt="Verso da carta">
+            </div>
+
+            <div class="memory-card" data-framework="freeza">
+                <img class="front-face" src="./card-Freeza1.svg" alt="Freeza">
+                <img class="back-face" src="./verso-card.svg" alt="Verso da carta">
+            </div>
+            <div class="memory-card" data-framework="freeza">
+                <img class="front-face" src="./card-Freeza2.svg" alt="Freeza">
+                <img class="back-face" src="./verso-card.svg" alt="Verso da carta">
+            </div>
+            
+            <div class="memory-card" data-framework="gohan">
+                <img class="front-face" src="./card-Gohan1.svg" alt="Gohan">
+                <img class="back-face" src="./verso-card.svg" alt="Verso da carta">
+            </div>
+            <div class="memory-card" data-framework="gohan">
+                <img class="front-face" src="./card-Gohan2.svg" alt="Gohan">
+                <img class="back-face" src="./verso-card.svg" alt="Verso da carta">
+            </div>
+
+            <div class="memory-card" data-framework="kuririn">
+                <img class="front-face" src="./card-Kuririn1.svg" alt="Kuririn">
+                <img class="back-face" src="./verso-card.svg" alt="Verso da carta">
+            </div>
+            <div class="memory-card" data-framework="kuririn">
+                <img class="front-face" src="./card-Kuririn2.svg" alt="Kuririn">
+                <img class="back-face" src="./verso-card.svg" alt="Verso da carta">
+            </div>
+
+            <div class="memory-card" data-framework="piccolo">
+                <img class="front-face" src="./card-Piccolo1.svg" alt="Piccolo">
+                <img class="back-face" src="./verso-card.svg" alt="Verso da carta">
+            </div>
+            <div class="memory-card" data-framework="piccolo">
+                <img class="front-face" src="./card-Piccolo2.svg" alt="Piccolo">
+                <img class="back-face" src="./verso-card.svg" alt="Verso da carta">
+            </div>
+
+            <div class="memory-card" data-framework="satan">
+                <img class="front-face" src="./card-Satan1.svg" alt="Satan">
+                <img class="back-face" src="./verso-card.svg" alt="Verso da carta">
+            </div>
+            <div class="memory-card" data-framework="satan">
+                <img class="front-face" src="./card-Satan2.svg" alt="Satan">
+                <img class="back-face" src="./verso-card.svg" alt="Verso da carta">
+            </div>
+
+            <div class="memory-card" data-framework="trunks">
+                <img class="front-face" src="./card-Trunks1.svg" alt="Trunks">
+                <img class="back-face" src="./verso-card.svg" alt="Verso da carta">
+            </div>
+            <div class="memory-card" data-framework="trunks">
+                <img class="front-face" src="./card-Trunks2.svg" alt="Trunks">
+                <img class="back-face" src="./verso-card.svg" alt="Verso da carta">
+            </div>
+
+            <div class="memory-card" data-framework="vegeta">
+                <img class="front-face" src="./card-Vegeta1.svg" alt="Vegeta">
+                <img class="back-face" src="./verso-card.svg" alt="Verso da carta">
+            </div>
+            <div class="memory-card" data-framework="vegeta">
+                <img class="front-face" src="./card-Vegeta2.svg" alt="Vegeta">
+                <img class="back-face" src="./verso-card.svg" alt="Verso da carta">
+            </div>
+
+        </section>
+
+    </div>
+
+    <script src="./script.js"></script>
+</body>
+</html>
